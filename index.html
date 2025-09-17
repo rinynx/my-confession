@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Luci</title>
+    <link rel="stylesheet" href="finalcss.css">
+</head>
+<body>
+
+    <div id="slide1" class="slide active">
+        <div id="typingText" class="typingTextStyle"></div>
+        <div id="nextText" class="typingTextStyle"></div>
+        <button id="nextButton1" class="nextButton">Next</button>
+    </div>
+
+    <div id="slide2" class="slide" style="background-color:#000000;">
+        <img id="centerImage" src="eyes.jpg" alt="Eyes Image">
+        <div id="typingText2" class="cuteText"></div>
+        <button id="nextButton2" class="nextButton">Next</button>
+    </div>
+
+    <div id="slide3" class="slide">
+        <div class="slideContent">
+            <img id="flowersImage" src="flowers.jpg" alt="Flowers">
+            <div class="textContainer">
+                <div id="slide3Text" class="typingTextStyle"></div>
+            </div>
+        </div>
+        <button id="nextButton3" class="nextButton">Next</button>
+    </div>
+
+    <div id="slide4" class="slide">
+        <div class="slideContent slide4Content">
+            <div>
+                <img src="shy.gif" alt="Shy">
+                <img src="hellokitty.gif" alt="Hello Kitty">
+            </div>
+            <div class="textContainer">
+                <div id="slide4Text" class="typingTextStyle"></div>
+            </div>
+        </div>
+        <button id="nextButton4" class="nextButton">Next</button>
+    </div>
+
+    <div id="slide5" class="slide" style="background: url('black.jpg') no-repeat center center fixed; background-size: cover;">
+        <div class="circleWrapper">
+            <div class="circleImages">
+                <img src="dumb.png" alt="Dumb" class="img1">
+                <img src="evade.png" alt="Evade" class="img2">
+                <img src="glitch.png" alt="Glitch" class="img3">
+                <img src="fishing.png" alt="Fishing" class="img4">
+                <img src="necktie.png" alt="Necktie" class="img5">
+            </div>
+            <div id="slide5Text" class="typingTextStyle"></div>
+        </div>
+        <button id="nextButton5" class="nextButton">Next</button>
+    </div>
+
+    <div id="slide6" class="slide" style="background: url('white.jpg') no-repeat center center fixed; background-size: cover; justify-content: flex-start; align-items: flex-start; padding: 50px;">
+        <div id="slide6Text"></div>
+        <button id="nextButton6" class="nextButton">Next</button>
+    </div>
+
+    <div id="slide7" class="slide" style="background-color:white; color:black; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+        <img src="flower2.jpg" alt="Flower" style="width:300px; height:auto; margin-bottom:20px;">
+        <div id="slide7Text" class="typingTextStyle" style="color:black; text-shadow:none;"></div>
+        <div class="buttons" style="display:flex; gap:20px;">
+            <button id="yesButton" style="padding:12px 24px; font-size:20px; background-color:black; color:white; border:none; cursor:pointer;">Yes</button>
+            <button id="noButton" style="padding:12px 24px; font-size:20px; background-color:black; color:white; border:none; cursor:pointer;">No</button>
+        </div>
+    </div>
+
+    <div class="playerBar" id="playerBar">
+        <div class="songInfo">
+            <img src="light.jpg" alt="Album Art">
+            <div class="songText">
+                <span class="title">my light (我的光)</span>
+                <span class="artist">Yung Kai</span>
+            </div>
+        </div>
+        <div class="controls">
+            <div class="buttons">
+                <button id="prevBtn">⏮</button>
+                <button id="playBtn">▶</button>
+                <button id="pauseBtn" style="display:none;">⏸</button>
+                <button id="nextSongBtn">⏭</button>
+            </div>
+            <div class="progress">
+                <div class="progressBar" id="progressBar"></div>
+            </div>
+        </div>
+        <div class="volume">
+            🔊 <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="1">
+        </div>
+    </div>
+
+    <audio id="bgMusic" src="mylight.mp3"></audio>
+
+    <script src="finalja.js"></script>
+</body>
+</html>
